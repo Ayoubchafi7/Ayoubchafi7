@@ -8,11 +8,14 @@ models that could run on a microcontroller — no cloud needed.
 
 ## Main project
 
-### TinyVoice Keyword Spotting *(in progress)*
+### [TinyVoice Keyword Spotting](https://github.com/Ayoubchafi7/tinyvoice-keyword-spotting) *(in progress)*
 Recognition of spoken commands ("on", "off", "up", "down", "stop", "go")
 with a tiny neural network designed for microcontrollers.
-Google Speech Commands dataset, MFCC features, small CNN, TensorFlow Lite
-int8 quantisation, MFCC in C and a browser demo.
+Google Speech Commands dataset (22,982 clips), MFCC features computed by
+hand with numpy, small CNN with 152,966 parameters.
+**First model: 90.25 % test accuracy.**
+Next steps: confusion analysis, model shrinking, TensorFlow Lite int8
+quantisation, MFCC in C and a browser demo.
 
 ## More projects
 
