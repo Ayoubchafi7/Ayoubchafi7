@@ -9,18 +9,23 @@ models that could run on a microcontroller — no cloud needed.
 ## Main project
 
 ### [TinyVoice Keyword Spotting](https://github.com/Ayoubchafi7/tinyvoice-keyword-spotting) *(v1.0)*
-Recognition of spoken commands ("on", "off", "up", "down", "stop", "go")
-with a tiny neural network designed for microcontrollers.
-Google Speech Commands dataset (22,982 clips), MFCC features computed by
-hand with numpy, small CNN with 152,966 parameters.
-**First model: 90.25 % test accuracy.** Int8 model down to **37.8 KB**, confusion and noise analysis, demo script and CI.
-MFCC also implemented in C and checked against Python.
+
+Recognition of six spoken commands ("on", "off", "up", "down", "stop",
+"go") from one-second clips, with a tiny neural network designed for
+microcontrollers.
+
+- Google Speech Commands dataset, 22,982 clips
+- MFCC features computed by hand in Python and in C
+- Small CNN, 152,966 parameters, **90.25 % test accuracy**
+- Int8 quantisation down to **37.8 KB**
+- Confusion matrix, noise-robustness analysis, demo script
+- 82 Python tests and C tests, running in CI on every push
 
 ## More projects
 
 - [C Embedded Sensor Simulator](https://github.com/Ayoubchafi7/c-embedded-sensor-simulator)
-  Embedded C temperature sensor with moving-average filter, state machine
-  (NORMAL / WARNING / ALARM), Makefile and tests.
+  Embedded C temperature sensor with ring buffer, moving-average filter,
+  state machine (NORMAL / WARNING / ALARM), Makefile and tests.
 - [Python Sensor Data Logger](https://github.com/Ayoubchafi7/python-sensor-data-logger)
   Simulated sensor readings, CSV export, statistics and z-score anomaly
   detection, with CLI and unit tests.
@@ -33,11 +38,12 @@ MFCC also implemented in C and checked against Python.
 
 ## Skills
 
-- **Python** — data processing, statistics, MFCC/audio features, testing
-- **C / C++** — embedded programming, sensors, filters, state machines
+- **Python** — data processing, MFCC/audio features, model training, testing
+- **C / C++** — embedded programming, sensors, ring buffers, filters,
+  state machines, FFT
 - **Java** — object-oriented design, validation, Java Time API
 - **SQL** — relational databases, joins, aggregation, analytics queries
-- **Tools** — Git, GitHub, Linux, Software Engineering
+- **Tools** — Git, GitHub Actions, Linux, Software Engineering
 
 ## Languages
 
