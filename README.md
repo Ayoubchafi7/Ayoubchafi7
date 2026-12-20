@@ -15,9 +15,11 @@ Recognition of six spoken commands ("on", "off", "up", "down", "stop",
 microcontrollers.
 
 - Google Speech Commands dataset, 22,982 clips
-- MFCC features computed by hand in Python and in C
-- Small CNN, 152,966 parameters, **90.25 % test accuracy**
-- Int8 quantisation down to **37.8 KB**
+- MFCC features computed by hand in Python and in C99
+- First CNN: 152,966 parameters, **90.25 % test accuracy**,
+  hand-made int8 quantisation to 149.9 KB at the same accuracy
+- Smaller model: 38,470 parameters, 86.16 % test accuracy,
+  int8 quantisation down to **37.8 KB** (86.04 %)
 - Confusion matrix, noise-robustness analysis, demo script
 - 82 Python tests and C tests, running in CI on every push
 
@@ -27,22 +29,26 @@ microcontrollers.
   Embedded C temperature sensor with ring buffer, moving-average filter,
   state machine (NORMAL / WARNING / ALARM), Makefile and tests.
 - [Python Sensor Data Logger](https://github.com/Ayoubchafi7/python-sensor-data-logger)
-  Simulated sensor readings, CSV export, statistics and z-score anomaly
-  detection, with CLI and unit tests.
+  Simulated sensor readings, CSV export, statistics, z-score anomaly
+  detection, temperature/humidity chart and JSON configuration file,
+  with CLI and unit tests.
+- [Java Task Manager — SmartTask](https://github.com/Ayoubchafi7/java-task-manager)
+  Object-oriented Java application with Maven and JUnit 5: tasks and
+  calendar, dependency graph with cycle detection, critical path,
+  sweep-line conflict detection, knapsack day planner, events,
+  CSV persistence, 15 tests and 81.21 % line coverage.
 - [SQL Sensor Database](https://github.com/Ayoubchafi7/sql-sensor-database)
-  Relational database for IoT sensor measurements: schema design, joins
-  and analytics queries.
-- [Java Task Manager](https://github.com/Ayoubchafi7/java-task-manager)
-  Object-oriented task and calendar application with reminders, rewards,
-  CSV persistence and tests.
+  Relational database for IoT sensor measurements: schema design with
+  ER diagram, joins, analytics views, indexes with a measured
+  before/after benchmark.
 
 ## Skills
 
 - **Python** — data processing, MFCC/audio features, model training, testing
 - **C / C++** — embedded programming, sensors, ring buffers, filters,
   state machines, FFT
-- **Java** — object-oriented design, validation, Java Time API
-- **SQL** — relational databases, joins, aggregation, analytics queries
+- **Java** — object-oriented design, algorithms, Maven, JUnit 5
+- **SQL** — relational databases, joins, views, indexes, analytics queries
 - **Tools** — Git, GitHub Actions, Linux, Software Engineering
 
 ## Languages
