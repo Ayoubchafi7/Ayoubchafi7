@@ -36,7 +36,7 @@ microcontrollers.
   Object-oriented Java application with Maven and JUnit 5: tasks and
   calendar, dependency graph with cycle detection, critical path,
   sweep-line conflict detection, knapsack day planner, events,
-  CSV persistence, 15 tests and 81.21 % line coverage.
+  CSV persistence and 18 tests.
 - [SQL Sensor Database](https://github.com/Ayoubchafi7/sql-sensor-database)
   Relational database for IoT sensor measurements: schema design with
   ER diagram, joins, analytics views, indexes with a measured
