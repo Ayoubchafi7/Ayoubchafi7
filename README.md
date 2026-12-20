@@ -45,8 +45,8 @@ microcontrollers.
 ## Skills
 
 - **Python** — data processing, MFCC/audio features, model training, testing
-- **C / C++** — embedded programming, sensors, ring buffers, filters,
-  state machines, FFT
+- **C** — embedded programming, sensors, ring buffers, filters,
+  state machines, FFT (C++ basics)
 - **Java** — object-oriented design, algorithms, Maven, JUnit 5
 - **SQL** — relational databases, joins, views, indexes, analytics queries
 - **Tools** — Git, GitHub Actions, Linux, Software Engineering
